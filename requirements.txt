@@ -1,0 +1,10 @@
+﻿gradio
+demucs
+librosa
+soundfile
+numpy
+scipy
+torch
+torchaudio
+pydub
+qrcode[pil]
